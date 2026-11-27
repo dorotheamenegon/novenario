@@ -2,7 +2,7 @@
  * Cache offline da aplicação e dos retratos do catálogo.
  * Atualize CACHE_VERSION sempre que publicar uma nova versão importante.
  */
-const CACHE_VERSION = "novenario-v1";
+const CACHE_VERSION = "novenario-v2";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 
@@ -15,6 +15,7 @@ const APP_SHELL = [
 // Retratos que acompanham o catálogo. Arquivos ausentes não impedem a instalação.
 const PORTRAITS = [
   "./retratos/alberione.jpg",
+  "./retratos/albertina.jpg",
   "./retratos/aleksandra-woznego.jpg",
   "./retratos/alexandrina.jpg",
   "./retratos/aloisio-boing.jpg",
@@ -25,15 +26,18 @@ const PORTRAITS = [
   "./retratos/antonio-padua.jpg",
   "./retratos/assunta-marchetti.jpg",
   "./retratos/barbara-maix.jpg",
+  "./retratos/boccardo.jpg",
   "./retratos/carlo-acutis.jpg",
   "./retratos/carlo-gnocchi.jpg",
   "./retratos/carminha.jpg",
+  "./retratos/catherine-doherty.jpg",
   "./retratos/chico-victor.jpg",
   "./retratos/clelia-merloni.jpg",
   "./retratos/concepcion-cabrera.jpg",
   "./retratos/conchita-barrecheguren.jpg",
   "./retratos/consolata-betrone.jpg",
   "./retratos/daniel-brottier.jpg",
+  "./retratos/diego-hernandez.jpg",
   "./retratos/donizete.jpg",
   "./retratos/durcovici.jpg",
   "./retratos/edoardo-rosaz.jpg",
@@ -65,6 +69,8 @@ const PORTRAITS = [
   "./retratos/katherine-drexel.jpg",
   "./retratos/komorek.jpg",
   "./retratos/leopoldo-mandic.jpg",
+  "./retratos/liberio.jpg",
+  "./retratos/lindalva.jpg",
   "./retratos/lolo.jpg",
   "./retratos/lucia-fatima.jpg",
   "./retratos/luis-orione.jpg",
@@ -74,12 +80,16 @@ const PORTRAITS = [
   "./retratos/margarida-savoia.jpg",
   "./retratos/maria-agreda.jpg",
   "./retratos/maria-candida.jpg",
+  "./retratos/maria-celina.jpg",
   "./retratos/maria-cristina-brando.jpg",
+  "./retratos/maria-diomira.jpg",
+  "./retratos/maria-eugenio.jpg",
   "./retratos/maria-grazia-tarallo.jpg",
   "./retratos/maria-merkert.jpg",
   "./retratos/maria-oliva.jpg",
   "./retratos/maria-rafols.jpg",
   "./retratos/maria-rosa-flesch.jpg",
+  "./retratos/maria-teresa-eucaristico.jpg",
   "./retratos/maria-teresa-merlo.jpg",
   "./retratos/mariam-baouardy.jpg",
   "./retratos/marie-deluil.jpg",
@@ -117,6 +127,7 @@ const PORTRAITS = [
 // Ícones e favicon são opcionais durante a etapa de criação das imagens.
 const OPTIONAL_ASSETS = [
   "./favicon.svg",
+  "./apple-touch-icon.png",
   "./icon-192.png",
   "./icon-512.png"
 ];
