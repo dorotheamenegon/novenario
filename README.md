@@ -28,3 +28,12 @@ A instalação e o funcionamento offline dependem de o site estar publicado em H
 - `retratos/`: imagens do catálogo.
 
 Ao publicar uma atualização importante, altere `CACHE_VERSION` no início de `sw.js` para renovar o cache dos dispositivos.
+
+
+## Versão 4 — leitura facilitada
+
+- Tipografia ampliada e com peso maior, especialmente para leitura em telas pequenas.
+- Contraste reforçado em textos, rótulos e botões.
+- Espaços verticais reduzidos entre seções, cartões e títulos.
+- Orações e biografias em fonte sem serifa mais nítida.
+- Cache offline atualizado para todos os retratos mapeados.

@@ -2,7 +2,7 @@
  * Cache offline da aplicação e dos retratos do catálogo.
  * Atualize CACHE_VERSION sempre que publicar uma nova versão importante.
  */
-const CACHE_VERSION = "novenario-v2";
+const CACHE_VERSION = "novenario-v4";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 
@@ -27,6 +27,7 @@ const PORTRAITS = [
   "./retratos/assunta-marchetti.jpg",
   "./retratos/barbara-maix.jpg",
   "./retratos/boccardo.jpg",
+  "./retratos/bruna-pellesi.jpg",
   "./retratos/carlo-acutis.jpg",
   "./retratos/carlo-gnocchi.jpg",
   "./retratos/carminha.jpg",
@@ -78,6 +79,7 @@ const PORTRAITS = [
   "./retratos/maggiorino.jpg",
   "./retratos/maravilhas.jpg",
   "./retratos/margarida-savoia.jpg",
+  "./retratos/maria-addolorata.jpg",
   "./retratos/maria-agreda.jpg",
   "./retratos/maria-candida.jpg",
   "./retratos/maria-celina.jpg",
@@ -117,6 +119,7 @@ const PORTRAITS = [
   "./retratos/teresa-jornet.jpg",
   "./retratos/teresa-neumann.jpg",
   "./retratos/teresa-verzeri.jpg",
+  "./retratos/teresa-zavagli.jpg",
   "./retratos/tiburcio-arnaiz.jpg",
   "./retratos/timoteo-giaccardo.jpg",
   "./retratos/ursula-ledochowska.jpg",
@@ -127,7 +130,6 @@ const PORTRAITS = [
 // Ícones e favicon são opcionais durante a etapa de criação das imagens.
 const OPTIONAL_ASSETS = [
   "./favicon.svg",
-  "./apple-touch-icon.png",
   "./icon-192.png",
   "./icon-512.png"
 ];
