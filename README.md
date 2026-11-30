@@ -37,3 +37,43 @@ Ao publicar uma atualização importante, altere `CACHE_VERSION` no início de `
 - Espaços verticais reduzidos entre seções, cartões e títulos.
 - Orações e biografias em fonte sem serifa mais nítida.
 - Cache offline atualizado para todos os retratos mapeados.
+
+
+## Versão 5 — correções de conteúdo
+
+- Datas corrigidas para o aniversário de morte: Francisco Spinelli, Maria da Conceição de São Jaime, Conchita Barrecheguren e Nicolò Rusca.
+- Títulos atualizados: São Rafael Arnáiz, Beato Lolo, Venerável Pio XII, Venerável Luigi Rocchi, Venerável Amparo Portilla e Venerável Madre Elísea.
+- Oração em cordel de Madre Escolástica substituída pela oração-modelo; as orações-modelo agora aparecem como "não oficial".
+- Fichas sem dados deixam de mostrar "não confirmado" e ganham o aviso "ficha em construção".
+- Leitor de tela: removido o aria-live do conteúdo inteiro. O app atualiza o dia ao voltar do segundo plano.
+
+
+## Versão 6 — leitura e layout
+
+- Botão "Aa" (topo e na oração): tema automático, claro ou noturno; tamanho e tipo de letra da oração. A escolha fica salva no aparelho.
+- Tela inicial mais enxuta: introdução em uma linha, campo de intenção compacto e "Como funciona" recolhido. As novenas de hoje aparecem logo.
+- Título do santo fora do nome (fica só na linha de baixo), sem cortar sobrenomes. Cruzinha removida dos retratos.
+- Detalhe: botão "Rezar agora" e, com novena em andamento, a oração vem antes da biografia.
+- Lista de santos ordenada pelo próximo aniversário de morte (ou A–Z); a posição da rolagem volta ao retornar do detalhe.
+- Calendário com "Ir para hoje"; contagem de dias rezados na tela inicial; botão de instalar some quando o app já está instalado.
+- Retratos reduzidos para no máximo 320 px (de 8,7 MB para cerca de 1 MB).
+- Faltam no repositório os retratos de: Teresa Jornet, Teresa Neumann, Teresa Verzeri, Teresa Zavagli, Tibúrcio Arnáiz, Timóteo Giaccardo, Úrsula Ledóchowska, Van Thuan e Vasyl Velychkovsky.
+
+
+## Versão 7 — funcionamento offline reforçado
+
+- O Service Worker pré-carrega o HTML, o manifesto, os ícones e os 111 retratos existentes no pacote.
+- As imagens usam caminhos relativos (`./retratos/...`), compatíveis com repositórios de projeto do GitHub Pages.
+- A interface não depende mais de fontes do Google: usa fontes instaladas no aparelho, portanto não precisa de internet para renderizar o texto.
+- Ao navegar sem conexão, o Service Worker abre a cópia local do aplicativo.
+- Os nove retratos que faltavam no ZIP de origem foram recuperados do acervo anterior e incluídos novamente no pacote.
+
+### Preparar o uso offline
+
+1. Publique todos os arquivos na raiz do repositório, mantendo a pasta `retratos/`.
+2. Abra o endereço HTTPS do GitHub Pages com internet.
+3. Aguarde alguns instantes para o navegador guardar os 111 retratos e os arquivos principais. A instalação do cache só termina depois que todos forem guardados.
+4. Feche e abra novamente o site ou o aplicativo instalado.
+5. Faça um teste desligando Wi-Fi e dados móveis. O catálogo, as orações e os retratos devem continuar disponíveis.
+
+O Service Worker não funciona abrindo o `index.html` diretamente como arquivo local (`file://`). É necessário acessar o site publicado em HTTPS. A intenção pessoal e os dias rezados ficam salvos no armazenamento local do navegador/aparelho; não são sincronizados automaticamente entre dispositivos.

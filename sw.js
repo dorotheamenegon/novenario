@@ -1,18 +1,23 @@
-/* Novenário — Service Worker
- * Cache offline da aplicação e dos retratos do catálogo.
- * Atualize CACHE_VERSION sempre que publicar uma nova versão importante.
+/*
+ * NOVENARIO — Service Worker v7
+ * Pre-carrega a aplicação, o manifesto, os ícones e todos os retratos locais.
+ * O primeiro acesso precisa ser feito com internet e em HTTPS (GitHub Pages).
  */
-const CACHE_VERSION = "novenario-v4";
+const CACHE_VERSION = "novenario-v7";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./manifest.json"
+  "./manifest.json",
+  "./favicon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
+  "./apple-touch-icon.png"
 ];
 
-// Retratos que acompanham o catálogo. Arquivos ausentes não impedem a instalação.
+// Todos estes arquivos existem dentro da pasta retratos/ do projeto.
 const PORTRAITS = [
   "./retratos/alberione.jpg",
   "./retratos/albertina.jpg",
@@ -127,29 +132,14 @@ const PORTRAITS = [
   "./retratos/vasyl-velychkovsky.jpg"
 ];
 
-// Ícones e favicon são opcionais durante a etapa de criação das imagens.
-const OPTIONAL_ASSETS = [
-  "./favicon.svg",
-  "./icon-192.png",
-  "./icon-512.png"
-];
-
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
+    // A instalação só termina quando o núcleo e todos os retratos estiverem guardados.
     const shell = await caches.open(SHELL_CACHE);
     await shell.addAll(APP_SHELL);
 
     const assets = await caches.open(ASSET_CACHE);
-    const results = await Promise.allSettled(
-      [...PORTRAITS, ...OPTIONAL_ASSETS].map(async (url) => {
-        try {
-          const response = await fetch(url, { cache: "reload" });
-          if (response.ok) await assets.put(url, response);
-        } catch (_) {
-          // Um retrato ou ícone indisponível não deve bloquear o app.
-        }
-      })
-    );
+    await assets.addAll(PORTRAITS);
 
     await self.skipWaiting();
   })());
@@ -173,30 +163,30 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Para páginas, tenta a versão mais recente e recorre ao HTML salvo sem internet.
+  // Navegação: tenta atualizar online; sem rede, abre o HTML previamente guardado.
   if (request.mode === "navigate") {
     event.respondWith((async () => {
+      const shell = await caches.open(SHELL_CACHE);
       try {
         const fresh = await fetch(request);
         if (fresh && fresh.ok) {
-          const cache = await caches.open(SHELL_CACHE);
-          cache.put("./index.html", fresh.clone());
+          await shell.put("./index.html", fresh.clone());
         }
         return fresh;
       } catch (_) {
-        const cached = await caches.match(request) ||
-          await caches.match("./index.html") ||
-          await caches.match("./");
-        return cached || new Response("Você está sem conexão. Abra o Novenário depois de se conectar à internet pelo menos uma vez.", {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8" }
-        });
+        const cached = await shell.match(request) ||
+          await shell.match("./index.html") ||
+          await shell.match("./");
+        return cached || new Response(
+          "<main lang=\"pt-BR\"><h1>Novenário</h1><p>Este aparelho ainda não guardou o aplicativo para uso offline. Conecte-se à internet, abra o Novenário e aguarde a preparação do conteúdo.</p></main>",
+          { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } }
+        );
       }
     })());
     return;
   }
 
-  // Recursos locais: cache primeiro para abrir rápido e funcionar offline.
+  // Recursos locais: cache primeiro, rede como alternativa.
   event.respondWith((async () => {
     const cached = await caches.match(request);
     if (cached) return cached;
@@ -204,8 +194,8 @@ self.addEventListener("fetch", (event) => {
     try {
       const response = await fetch(request);
       if (response && response.ok) {
-        const cache = await caches.open(ASSET_CACHE);
-        cache.put(request, response.clone());
+        const assets = await caches.open(ASSET_CACHE);
+        await assets.put(request, response.clone());
       }
       return response;
     } catch (_) {
