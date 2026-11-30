@@ -507,10 +507,16 @@
       function isPrayed(person,date) { try { return localStorage.getItem(prayedKey(person,date)) === "1"; } catch { return false; } }
       function setPrayed(person,date,value) { try { const key=prayedKey(person,date); if(value) localStorage.setItem(key,"1"); else localStorage.removeItem(key); } catch {} }
       function personBio(person) { return FACTS[person.id]?.bio || person.bio; }
+      function portraitUrl(path) {
+        // Resolve os retratos relativamente à pasta do aplicativo. Isso funciona
+        // tanto em domínio próprio quanto em repositórios GitHub Pages (/nome-do-repo/).
+        const cleanPath = String(path || "").replace(/^\/+/, "").replace(/^(?:\.\/)+/, "");
+        return new URL(cleanPath, new URL("./", document.baseURI)).href;
+      }
       function portraitMarkup(person, size="md") {
         const path = PORTRAITS[person.id];
         const cls = size === "lg" ? "medal large" : size === "sm" ? "medal small" : "medal";
-        const photo = path ? `<img src=".${esc(path)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+        const photo = path ? `<img src="${esc(portraitUrl(path))}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : "";
         return `<span class="${cls}" aria-hidden="true">${photo}<span class="monogram">${esc(monogram(person.name))}</span></span>`;
       }
       function progressMarkup(dayIndex) {

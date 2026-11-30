@@ -3,7 +3,7 @@
  * Pre-carrega a aplicação, o manifesto, os ícones e todos os retratos locais.
  * O primeiro acesso precisa ser feito com internet e em HTTPS (GitHub Pages).
  */
-const CACHE_VERSION = "novenario-v7";
+const CACHE_VERSION = "novenario-v8";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 
@@ -134,12 +134,29 @@ const PORTRAITS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
-    // A instalação só termina quando o núcleo e todos os retratos estiverem guardados.
+    // O núcleo do app é obrigatório; cada retrato é armazenado individualmente.
+    // Assim, um único arquivo ausente não impede o Service Worker inteiro de instalar.
     const shell = await caches.open(SHELL_CACHE);
     await shell.addAll(APP_SHELL);
 
     const assets = await caches.open(ASSET_CACHE);
-    await assets.addAll(PORTRAITS);
+    const results = await Promise.all(PORTRAITS.map(async (path) => {
+      const request = new Request(new URL(path, self.registration.scope).href, { cache: "reload" });
+      try {
+        const response = await fetch(request);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        await assets.put(request, response.clone());
+        return { path, ok: true };
+      } catch (error) {
+        console.warn("Novenário: retrato não foi armazenado nesta instalação:", path, error);
+        return { path, ok: false };
+      }
+    }));
+
+    const failed = results.filter((item) => !item.ok);
+    if (failed.length) {
+      console.warn(`Novenário: ${failed.length} retrato(s) não entraram no cache offline.`);
+    }
 
     await self.skipWaiting();
   })());

@@ -77,3 +77,11 @@ Ao publicar uma atualização importante, altere `CACHE_VERSION` no início de `
 5. Faça um teste desligando Wi-Fi e dados móveis. O catálogo, as orações e os retratos devem continuar disponíveis.
 
 O Service Worker não funciona abrindo o `index.html` diretamente como arquivo local (`file://`). É necessário acessar o site publicado em HTTPS. A intenção pessoal e os dias rezados ficam salvos no armazenamento local do navegador/aparelho; não são sincronizados automaticamente entre dispositivos.
+
+
+## Versão 8 — correção dos retratos e cache offline
+
+- Corrigida a resolução dos caminhos dos retratos em GitHub Pages, inclusive em repositórios publicados em subpastas.
+- Atualizada a versão do cache para `novenario-v8`, removendo o cache anterior após ativação.
+- O pré-cache de retratos agora é feito individualmente: um arquivo ausente não impede a instalação do Service Worker.
+- Os 111 retratos referenciados pelo catálogo foram conferidos contra os arquivos incluídos no pacote.
