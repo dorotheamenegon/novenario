@@ -87,7 +87,7 @@ O Service Worker não funciona abrindo o `index.html` diretamente como arquivo l
 - Os 111 retratos referenciados pelo catálogo foram conferidos contra os arquivos incluídos no pacote.
 
 
-## Versão 9 — orações personalizadas
+## Versão 10 — revisão de dezembro — orações personalizadas
 
 - Foram acrescentadas 81 orações originais, personalizadas a partir das biografias disponíveis.
 - Cada texto é identificado no aplicativo como oração de devoção particular, não como oração oficial ou litúrgica.
@@ -96,3 +96,8 @@ O Service Worker não funciona abrindo o `index.html` diretamente como arquivo l
 - `manifest.json` e `favicon.svg` foram restaurados no pacote; o núcleo PWA não depende de fontes externas do Google.
 - Foram corrigidas as fichas de Maria Margherita Diomira do Verbo Encarnado, Tecla Merlo e Maria Addolorata Luciani, conforme fontes institucionais.
 - Consulte `ORACOES-PERSONALIZADAS.md` e `FONTES-BIOGRAFICAS-E-NOTAS.md` para revisar os textos e as fontes.
+
+
+## Revisão de dezembro (versão 10)
+
+O calendário de dezembro foi revisto: 12 orações oficiais ou institucionais foram preservadas por meio de trechos de referência e links para os textos integrais; Maria Margherita Diomira recebeu uma oração original de devoção particular. Foram atualizados os títulos canônicos de Madre Bernarda Heimgartner, Padre Rodolfo Komorek e Padre Libério Rodrigues Moreira. Consulte `REVISAO-DEZEMBRO-2026.md` para as fontes e notas editoriais.
