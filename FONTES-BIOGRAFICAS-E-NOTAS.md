@@ -60,3 +60,106 @@ As fontes abaixo foram usadas como apoio biográfico para as orações personali
 ## Limites
 
 Para algumas pessoas, a biografia institucional disponível é breve ou não foi localizada nesta rodada. Nesses casos, a oração foi escrita com linguagem prudente, sem inventar episódios. Os dados de Filomena e Marie Rose Ferron merecem revisão adicional antes de qualquer afirmação de status canônico.
+
+---
+
+# Revisão do Bloco 03 — julho, agosto e setembro de 2027
+
+## Mudanças de situação canônica
+
+- **Maria Oliva Bonaldo do Corpo Místico:** Venerável. Decreto de virtudes heroicas publicado pela Santa Sé em 9/12/2013: `https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2013/12/09/0824/01851.html`.
+- **Maria do Carmo da Santíssima Trindade (Madre Carminha):** Venerável. Dicastério para as Causas dos Santos: `https://www.causesanti.va/it/venerabili/maria-del-monte-carmelo-della-santissima-trinita-al-secolo-carmen-caterina-bueno.html`.
+- **Maria dos Anjos de Santa Teresa (Dinah Amorim):** Venerável. Dicastério para as Causas dos Santos: `https://www.causesanti.va/it/venerabili/maria-degli-angeli-di-santa-teresa-al-secolo-dinah-amorim.html`.
+- **Aleksander Woźny:** Venerável. Dicastério para as Causas dos Santos: `https://www.causesanti.va/it/venerabili/aleksander-wozny.html`.
+- **Francisco de Paula Victor:** Beato. Dicastério para as Causas dos Santos: `https://www.causesanti.va/it/santi-e-beati/francisco-de-paula-victor.html`.
+
+## Outras conferências e correções biográficas
+
+- **Maria Addolorata do Sagrado Costado:** nome e título ajustados; dados biográficos conferidos na página do Dicastério: `https://www.causesanti.va/it/venerabili/maria-addolorata-del-sacro-costato-al-secolo-maria-luciani.html`.
+- **Sílvio Dissegna:** mantido como Venerável; Dicastério: `https://www.causesanti.va/it/venerabili/silvio-dissegna.html`. Não foi localizada oração própria institucional confirmada; aplicado o modelo padrão.
+- **Tiburcio Arnáiz:** nascimento mantido em 11/08/1865, conforme a biografia oficial dos Jesuítas: `https://www.jesuits.global/saint-blessed/blessed-tiburcio-arnaiz-munoz/`. Uma passagem biográfica da página do Dicastério contém ano incongruente; não foi usada para a data de nascimento.
+- **Aleksander Woźny:** data de nascimento corrigida para 25/06/1910, conforme o Dicastério.
+- **André Maria Borello:** data de nascimento corrigida para 08/03/1916, conforme a Família Paulina: `https://www.paoline.org/bem-aventurados-veneraveis-da-familia-paulina/veneravel-riccardo-andrea-m-borello/?lang=pt-pt`.
+- **Dom José Antônio do Couto:** nascimento e falecimento completados; fonte da Diocese de Taubaté: `https://diocesedetaubate.org.br/dom-jose-antonio-do-coutoviveu-o-evangelho-e-anunciou-cristo/`.
+- **Madre Cecília:** local de nascimento fixado em Piracicaba; as fontes consultadas divergem quanto ao dia de nascimento (7/07 ou 7/11/1852). A divergência foi mantida explicitamente, sem escolher uma data sem consenso. Fonte da causa: `https://fcmaria.org.br/canonizacao-da-fundadora-madre-cecilia/`.
+- **Maria dos Anjos de Santa Teresa:** data do calendário corrigida de 15/07 para 01/09, dia de seu falecimento, conforme o Dicastério.
+- **Santa Filomena:** mantida como memória devocional tradicional; data do calendário ajustada para 11/08, festa tradicional. Não se apresenta o ano 304 como data histórica confirmada. Vatican News esclarece a situação de sua devoção e a retirada do calendário litúrgico universal: `https://www.vaticannews.va/en/saints/08/13/saint-philomena.html`.
+
+## Situação de causas que não representa mudança de título
+
+- **Josef Kentenich:** continua Servo de Deus; o processo foi suspenso em 3/05/2022, segundo Schoenstatt: `https://www.schoenstatt.org/en/2022/05/beatification-process-of-father-kentenich-suspended/`. Suspensão não equivale a encerramento nem a reconhecimento de virtudes heroicas.
+- **Dom Hélder Câmara:** continua Servo de Deus; a causa está na fase romana e a Positio super virtutibus estava em preparação nas fontes arquidiocesanas consultadas: `https://www.arquidioceseolindarecife.org/saiba-como-colaborar-para-a-causa-de-beatificacao-e-canonizacao-de-dom-helder/`.
+- **Teresa Neumann:** continua Serva de Deus; causa aberta em 2005, ainda em andamento nas fontes diocesanas: `https://bistum-regensburg.de/news/weihbischof-dr-josef-graf-beim-20-grossen-gebetstag-um-die-seligsprechung-der-therese-neumann`.
+- **Eugène Prévost:** continua Servo de Deus; fontes da Congregação dos Oblatos de Béthanie: `https://oblatesbethanie.org/en/prayer-for-the-beatification-of-father-eugene-prevost/`.
+- **Padre João Batista Reus:** continua Servo de Deus; fonte do Santuário: `https://padrereus.org.br/processo-de-beatificacao/`.
+- **Dom José Antônio do Couto:** continua Servo de Deus; causa em andamento, conforme a Diocese de Taubaté.
+- **Madre Cecília:** continua Serva de Deus; processo em andamento conforme a congregação.
+
+## Fontes de oração institucional consultadas
+
+- Madre Assunta Marchetti: `https://madreassunta.com.br/oracoes/`.
+- Maria Oliva Bonaldo: `https://www.figliedellachiesa.org/images/chi_siamo/oliva_bonaldo/Bonaldo-Inglese.pdf#page=47`.
+- Madre Carminha: `https://www.a12.com/redacaoa12/igreja/carmelo-de-tremembe-sp-celebra-novena-pedindo-beatificacao-de-fundadora`.
+- Santa Paulina: Congregação das Irmãzinhas da Imaculada Conceição, `https://ciic.org.br/`.
+- Consolata Betrone: `https://www.consolatabetrone-monasterosacrocuore.it/wp/lingua-portuguesa/a-causa-de-canonizacao/oracao-para-implorar-gracas/`.
+- Maggiorino Vigolungo: `https://www.paoline.org/blessed-and-venerable-pauline-family/venerable-maggiorino-vigolungo/?lang=en`.
+- Juan Bonal: `https://www.chcsa.org/Recursos/Descarga/4138/abril-mayo-junio-2024`.
+- Aleksander Woźny: `https://www.wkn.com.pl/wp-content/uploads/2020/11/DROGA_Biuletyn-3_2020.pdf#page=24`.
+- André Borello: `https://www.paoline.org/bem-aventurados-veneraveis-da-familia-paulina/veneravel-riccardo-andrea-m-borello/?lang=pt-pt`.
+- Cardeal Van Thuận: `https://www.cardinalvanthuan.va/en/`.
+- Dom Hélder Câmara: `https://www.arquidioceseolindarecife.org/saiba-como-colaborar-para-a-causa-de-beatificacao-e-canonizacao-de-dom-helder/`.
+- Padre Reus: `https://padrereus.org.br/wp-content/uploads/2025/09/boletim-07-dez-2012.pdf#page=4`.
+- Dom José Antônio do Couto: `https://diocesedetaubate.org.br/dom-jose-antonio-do-coutoviveu-o-evangelho-e-anunciou-cristo/`.
+- Eugène Prévost: `https://oblatesbethanie.org/en/prayer-for-the-beatification-of-father-eugene-prevost/`.
+- Josef Kentenich: `https://www.schoenstatt.org/en/2022/05/beatification-process-of-father-kentenich-suspended/`.
+- Teresa Neumann: `https://bistum-regensburg.de/fileadmin/Dateien/pdf/Seligsprechung_03_ThereseNeumann.pdf#page=2`.
+- Madre Cecília: `https://fcmaria.org.br/canonizacao-da-fundadora-madre-cecilia/`.
+
+**Critério:** a existência de oração institucional é indicada como referência externa. Os textos offline originais do NOVENÁRIO não são apresentados como transcrições ou traduções oficiais, salvo onde a ficha está marcada como oração institucional reproduzida.
+
+
+## Bloco 04 - outubro, novembro e dezembro de 2027 (revisão de 02/12/2026)
+
+| Pessoa | Situação canônica / data | Fonte principal |
+|---|---|---|
+| Francisco Barrecheguren Montagut | Venerável; 21/08/1881 - 07/10/1957 | https://www.causesanti.va/it/venerabili/francesco-barrecheguren-montagut.html |
+| Pio XII | Venerável; 02/03/1876 - 09/10/1958 | https://www.papapioxii.it/ |
+| Carlo Acutis | Santo; canonizado em 07/09/2025; nasceu em Londres em 03/05/1991 | https://www.vatican.va/content/leo-xiv/en/homilies/2025/documents/20250907-omelia-frassati-acutis.html |
+| Alexandrina Maria da Costa | Beata; 30/03/1904 - 13/10/1955 | https://www.causesanti.va/it/santi-e-beati/alexandrina-maria-da-costa.html |
+| Anselmo de Santo André Corsini (Maciej Józef Gądek) | Servo de Deus; 24/02/1884 - 15/10/1969 | https://www.anzelmgadek.pl/proces-beatyfikacyjny/ |
+| Geraldo Majella | Santo; 06/04/1726 - 16/10/1755 | https://www.causesanti.va/it/santi-e-beati/gerardo-maiella.html |
+| Jerzy Popiełuszko | Beato e mártir; 14/09/1947 - 19/10/1984 | https://popieluszko.net.pl/ |
+| Manuel Lozano Garrido (Lolo) | Beato; 09/08/1920 - 03/11/1971 | https://www.causesanti.va/it/santi-e-beati/manuel-lozano-garrido.html |
+| Faustina Zavagli (Irmã Teresa de Jesus Crucificado) | Serva de Deus; 04/10/1835 - 06/11/1910 | https://www.diocesi.rimini.it/diocesi/santi-e-beati-della-chiesa-di-rimini/ |
+| Isabel da Trindade | Santa; 18/07/1880 - 09/11/1906 | https://www.causesanti.va/it/celebrazioni/canonizzazioni/2016.html |
+| Maria Luísa Merkert | Beata; 21/09/1817 - 14/11/1872 | https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20070930_merkert_en.html |
+| Clélia Merloni | Beata; 10/03/1861 - 21/11/1930 | https://www.causesanti.va/it/santi-e-beati/clelia-merloni.html |
+| Margarida de Saboia | Beata; nasceu em 1382 e morreu em 23/11/1464 | https://www.liriocatolico.com.br/enciclopedia/palavra/beata_margarida_de_saboia/ |
+| Pelágio Sauter | Venerável; 09/09/1878 - 23/11/1961 | https://www.causesanti.va/it/venerabili/pelagio-sauter.html |
+| Tiago Alberione | Beato; 04/04/1884 - 26/11/1971 | https://www.causesanti.va/it/santi-e-beati/giacomo-alberione.html |
+| Giustina Schiapparoli | Venerável; 19/07/1819 - 30/11/1877 | https://www.causesanti.va/it/venerabili/giustina-schiapparoli.html |
+| Maria Rosa de Jesus (Bruna Pellesi) | Beata; 11/11/1917 - 01/12/1972 | https://www.causesanti.va/it/santi-e-beati/maria-rosa-pellesi.html |
+| Anton Durcovici | Beato e mártir; 17/05/1888 - 10/12/1951 | https://www.causesanti.va/it/santi-e-beati/anton-durcovici.html |
+| Maria Maravilhas de Jesus | Santa; 04/11/1891 - 11/12/1974 | https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20030504_maravillas_po.html |
+| Rodolfo Komorek | Venerável; 11/10/1890 - 11/12/1949 | https://padrerodolfokomorek.salesianossp.org.br/biografia-2/ |
+| Bernarda Heimgartner | Venerável; 26/11/1822 - 13/12/1863 | https://www.vaticannews.va/pt/igreja/news/2023-05/projeto-sisters-irmas-santa-cruz-menzingen-madre-bernarda.html |
+| Catherine de Hueck Doherty | Serva de Deus; 15/08/1896 - 14/12/1985 | https://madonnahouse.org/about/catherine-doherty/ |
+| Clemente Marchisio | Beato; 01/03/1833 - 16/12/1903 | https://www.causesanti.va/it/santi-e-beati/clemente-marchisio.html |
+| Elísea Oliver Molina | Venerável; 09/07/1869 - 17/12/1931 | https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/14/160614c.pdf |
+| Maria Margherita Diomira do Verbo Encarnado (Maria Allegri) | Venerável; 26/04/1651 - 17/12/1677 | https://www.causesanti.va/it/venerabili/maria-margherita-diomira-del-verbo-incarnato-al-secolo-maria-all.html |
+| Libério Rodrigues Moreira | Venerável; 30/06/1884 - 21/12/1980 | https://diocesedivinopolis.org.br/padre-liberio-rodrigues-moreira-e-declarado-veneravel-pela-igreja/ |
+| Antônio de Sant'Anna Galvão | Santo; nasceu em 1739; morreu em 23/12/1822 | https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20070511_galvao_po.html |
+| Sára Salkaházi | Beata e mártir; 11/05/1899 - 27/12/1944 | https://www.mindszentyalapitvany.hu/en/canonization/hungarian-blesseds/blessed-sara-salkahazi |
+| João Maria Boccardo | Beato; 20/11/1848 - 30/12/1913 | https://www.causesanti.va/it/santi-e-beati/giovanni-maria-boccardo.html |
+
+### Notas de reconciliação e cautela
+
+- Pelágio Sauter: a ficha oficial do Dicastério o apresenta como Venerável; o registro do aplicativo foi atualizado de Servo de Deus para Venerável.
+- Padre Libério: a Diocese de Divinópolis e a postulação registram falecimento em 21/12/1980. O dia 22/12 corresponde ao sepultamento, não ao falecimento; o calendário foi corrigido para 21/12.
+- Maria Rosa Pellesi: a ficha atual do Dicastério e o formulário litúrgico local registram nascimento em 11/11/1917; alguns materiais anteriores indicam 10/11. Foi adotada a ficha atual e a divergência foi anotada.
+- Rodolfo Komorek: a postulação oficial e a documentação diocesana registram 11/10/1890; um boletim salesiano antigo registra 11/08. Foi adotada a data da postulação oficial.
+- Isabel da Trindade: o calendário preserva 09/11, data do falecimento e memória indicada pelo Dicastério; algumas comunidades carmelitas celebram 08/11.
+- Frei Galvão: o calendário preserva o dies natalis de 23/12; a memória litúrgica brasileira ocorre em 25/10.
+- João Maria Boccardo: o calendário preserva o dies natalis de 30/12; a memória litúrgica é celebrada em 20/11.
+- Bernarda Heimgartner: a novena institucional em PDF ainda conserva o título histórico Serva de Deus; a situação canônica atual é Venerável desde 26/03/1994.
+- Maria Luísa Merkert e Margarida de Saboia: não foi localizado texto institucional completo de oração própria nas fontes consultadas; mantiveram-se orações-modelo originais, explicitamente identificadas como não oficiais.

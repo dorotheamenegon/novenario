@@ -1,9 +1,9 @@
 /*
- * NOVENARIO — Service Worker v10
+ * NOVENARIO — Service Worker v13
  * Pre-carrega a aplicação, o manifesto, os ícones e todos os retratos locais.
  * O primeiro acesso precisa ser feito com internet e em HTTPS (GitHub Pages).
  */
-const CACHE_VERSION = "novenario-v10";
+const CACHE_VERSION = "novenario-v17-bloco04";
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const ASSET_CACHE = `${CACHE_VERSION}-assets`;
 

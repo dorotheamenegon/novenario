@@ -1,25 +1,14 @@
-# Como preparar o NOVENÁRIO para funcionar offline
+# NOVENÁRIO V13 — funcionamento offline
 
-O NOVENÁRIO agora guarda no aparelho os arquivos necessários para continuar funcionando sem internet.
+1. Publique todos os arquivos desta pasta no GitHub Pages, mantendo `index.html`, `manifest.json`, `sw.js`, `favicon.svg`, ícones e a pasta `retratos` na raiz.
+2. Abra o endereço HTTPS publicado com internet.
+3. Aguarde a primeira carga para que o Service Worker guarde o aplicativo e os retratos.
+4. Feche e reabra o app. Depois disso, o catálogo, as orações-modelo completas, o campo de pedido e os retratos ficam disponíveis offline.
+5. Os links externos para orações oficiais/institucionais continuam dependendo de internet.
 
-## Primeira preparação (obrigatória)
+A intenção digitada no campo do pedido é guardada apenas no armazenamento local do aparelho. A versão do cache é `novenario-v13`.
 
-1. Publique o conteúdo completo deste pacote no GitHub Pages. Não renomeie `index.html`, `manifest.json`, `sw.js` ou a pasta `retratos`.
-2. Abra o endereço HTTPS do GitHub Pages com Wi-Fi ou dados móveis ligados.
-3. Aguarde o carregamento inicial terminar. O Service Worker baixa o aplicativo, os ícones e os 111 retratos incluídos neste pacote.
-4. Feche e abra o site novamente. Se instalou o PWA, abra também pelo ícone da tela inicial.
-5. Desligue Wi-Fi e dados móveis e teste: Hoje, Calendário, Santos, biografias, orações e retratos.
+A edição V13 inclui as orações-modelo de janeiro com campo de intenção e links para as fontes originais. O primeiro acesso após a publicação deve ser feito com internet para atualizar o cache.
 
-## O que funciona sem internet
 
-- Tela Hoje, calendário e catálogo de santos.
-- Biografias, orações e retratos que estão incluídos no pacote.
-- Intenção pessoal, preferências e marcação dos dias rezados, salvos localmente neste aparelho/navegador.
-
-## Importante
-
-- O primeiro acesso precisa ser online. O cache não pode ser preparado se o aparelho nunca abriu o site publicado.
-- O acesso deve ser por HTTPS (GitHub Pages), não abrindo o arquivo `index.html` diretamente no computador.
-- Os dados salvos localmente não são sincronizados automaticamente com outros aparelhos.
-- Se o navegador apagar os dados do site, o cache e os dados locais podem ser removidos; basta abrir novamente online para baixar o conteúdo.
-- Quando publicar uma atualização futura, o `sw.js` deve receber uma nova versão em `CACHE_VERSION` para renovar o cache.
+Atualização v17: Blocos 01 a 04 revisados; cache do service worker atualizado para novenario-v17-bloco04.

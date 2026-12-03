@@ -1,4 +1,6 @@
-# Orações personalizadas do NOVENÁRIO
+# Orações personalizadas do NOVENÁRIO — outros meses
+
+> **Nota de atualização:** as orações das pessoas celebradas em dezembro foram revistas e substituídas na versão 12. Consulte `ORACOES-DEZEMBRO-COMPLETAS.md` para as versões atuais e completas desse mês. Este arquivo preserva as composições destinadas às demais datas do catálogo.
 
 ## Natureza dos textos
 
@@ -9,16 +11,6 @@ Quando uma fonte institucional foi localizada, ela aparece no fim da ficha. As n
 ## Venerável Félix de Jesús Rougier
 
 Deus, Pai que chama trabalhadores para a vossa messe, nós vos agradecemos pelo testemunho de Félix de Jesús Rougier. Chamado da França às missões da América Latina, ele serviu na Colômbia e no México e, mesmo diante de impedimentos e provações, perseverou na obra que discernia como vontade vossa. Sustentai os sacerdotes, formadores e missionários que hoje enfrentam dificuldades. Dai-nos docilidade ao Espírito Santo, coragem para anunciar o Evangelho e humildade para trabalhar em comunhão com a Igreja. Por sua intercessão, fortalecei as vocações e as famílias que as acompanham. Por Cristo, nosso Senhor. Amém.
-
----
-
-## Maria Margherita Diomira do Verbo Encarnado
-
-Senhor Jesus, Verbo eterno do Pai, nós vos damos graças pelo testemunho de Maria Margherita Diomira do Verbo Encarnado. Na vida contemplativa, ela procurou permanecer unida ao mistério da vossa Encarnação, amou a Eucaristia e a Virgem Maria e ofereceu com paciência seus sofrimentos pela Igreja e pela salvação das almas. A comunidade em que viveu também acolhia peregrinos e educava meninas pobres. Ensinai-nos a transformar a oração em caridade e a viver com simplicidade, mesmo quando ninguém vê. Por sua intercessão, dai perseverança aos contemplativos e esperança aos que sofrem. Amém.
-
-Fonte biográfica consultada: [Dicastério para as Causas dos Santos](https://www.causesanti.va/it/venerabili/maria-margherita-diomira-del-verbo-incarnato-al-secolo-maria-all.html).
-
-Nota editorial: A fonte do Dicastério para as Causas dos Santos identifica Maria Margherita Diomira del Verbo Incarnato (Maria Allegri), 1651-1677, declarada Venerável em 19 de janeiro de 2023. Esta versão corrige as datas divergentes da ficha anterior e atualiza sua memória para 17 de dezembro.
 
 ---
 
@@ -554,40 +546,104 @@ Fonte biográfica consultada: [Dicastério para as Causas dos Santos](https://ww
 
 ---
 
-## Santa Maria Maravilhas de Jesus
 
-Senhor, que atraís os corações para a oração e para o serviço, nós vos agradecemos por Maria Maravilhas de Jesus. Carmelita descalça, ela fundou mosteiros e sustentou comunidades de oração em tempos de perseguição, sem deixar de ajudar os pobres e os necessitados. Sua vida uniu contemplação, firmeza e confiança em vós. Ensinai-nos a construir espaços de silêncio que não nos afastem do sofrimento do mundo, mas nos tornem mais disponíveis para servir. Abençoai os contemplativos, as pessoas perseguidas e os que vivem em comunidades frágeis. Por sua intercessão, renovai nossa fidelidade à oração e à caridade. Amém.
-
-Fonte biográfica consultada: [Vaticano](https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20030504_maravillas_po.html).
 
 ---
 
-## Beata Bernarda Heimgartner
+# Adendo de revisão — Bloco 03 (julho a setembro de 2027)
 
-Senhor, mestre de toda sabedoria, nós vos agradecemos por Bernarda Heimgartner, que ajudou a fundar uma família religiosa dedicada à educação e à formação cristã. Em vez de buscar uma vida protegida, ela discerniu com suas companheiras uma missão junto às meninas e às comunidades que precisavam de escolas. Dai aos educadores coragem para abrir caminhos e paciência para acompanhar cada aluno. Abençoai as crianças sem acesso à educação, os professores e as religiosas que trabalham em regiões distantes. Por sua intercessão, fazei que nossas escolas formem pessoas livres, responsáveis e abertas ao bem comum. Amém.
+## Orações padrão aplicadas
 
-Fonte biográfica consultada: [Sisters of the Holy Cross](https://www.holycrossengland.org.uk/beginnings).
+Aplicar o modelo padrão do responsável pelo NOVENÁRIO somente aos Veneráveis sem oração própria institucional confirmada nas fontes consultadas:
 
----
+- Venerável Maria dos Anjos de Santa Teresa (Dinah Amorim).
+- Venerável Maria Addolorata do Sagrado Costado.
+- Venerável Sílvio Dissegna.
 
-## Venerável Madre Elísea Oliver Molina
+Modelo utilizado:
 
-Senhor, Deus vivo e verdadeiro, nós vos agradecemos por Madre Elísea Oliver Molina, carmelita que ajudou a dar forma à Congregação das Irmãs da Virgem Maria do Monte Carmelo. Como mestra de noviças e superiora, procurou formar uma comunidade de oração, fraternidade e serviço, com atenção especial aos pobres, aos doentes e aos idosos. Ensinai-nos a fazer extraordinariamente bem as tarefas ordinárias e a viver a presença de Deus no cotidiano. Abençoai as religiosas, os formadores e todos os que cuidam de pessoas frágeis. Por sua intercessão, tornai-nos disponíveis às necessidades do nosso tempo. Amém.
+> Deus, Pai de misericórdia, Vós que chamastes [a Venerável Serva de Deus / o Venerável Servo de Deus] **[Nome]** a viver o Evangelho com fidelidade e amor, concedei-me a graça de seguir o seu exemplo de vida cristã.
+>
+> Se for da vossa vontade, apressai o dia em que a Igreja reconheça a sua santidade e concedei-me, por sua intercessão, a graça que agora vos peço:
+>
+> [Pedido]
+>
+> Por nosso Senhor Jesus Cristo, na unidade do Espírito Santo. Amém.
+>
+> Rezar 1 Pai-Nosso, 1 Ave-Maria e 1 Glória ao Pai.
 
-Fonte biográfica consultada: [Irmãs da Virgem Maria do Monte Carmelo](https://hcarm-orihuela.com/madre-elisea-oliver-molina/breve-biografia/).
+## Orações personalizadas atualizadas
 
----
+As fichas de Maggiorino Vigolungo, François-Xavier Nguyễn Văn Thuận e Dom Hélder Câmara tinham o modelo genérico, embora existam materiais institucionais de oração. O texto offline foi substituído por oração original e específica, sem transcrever literalmente as fontes. Os links institucionais permanecem na ficha do aplicativo e no relatório de fontes.
 
-## Servo de Deus Libério Rodrigues Moreira
+## Fontes institucionais de oração
 
-Pai dos pobres e consolador dos enfermos, nós vos agradecemos por Libério Rodrigues Moreira. Nascido em família humilde, precisou trabalhar desde cedo e só mais tarde conseguiu entrar no seminário. Como sacerdote, serviu várias comunidades, ajudou a construir igrejas e permaneceu próximo dos doentes e dos pobres, inclusive em seus últimos anos numa casa de acolhida. Dai-nos humildade para servir sem buscar honras e perseverança para continuar fazendo o bem mesmo quando a saúde diminui. Abençoai os sacerdotes idosos, os pobres e os que vivem em instituições de acolhimento. Por sua intercessão, sustentai os que cuidam deles. Amém.
+- Madre Assunta Marchetti — `https://madreassunta.com.br/oracoes/`
+- Maria Oliva Bonaldo — `https://www.figliedellachiesa.org/images/chi_siamo/oliva_bonaldo/Bonaldo-Inglese.pdf#page=47`
+- Madre Carminha — `https://www.a12.com/redacaoa12/igreja/carmelo-de-tremembe-sp-celebra-novena-pedindo-beatificacao-de-fundadora`
+- Santa Paulina — Congregação das Irmãzinhas da Imaculada Conceição (`https://ciic.org.br/`)
+- Consolata Betrone — `https://www.consolatabetrone-monasterosacrocuore.it/wp/lingua-portuguesa/a-causa-de-canonizacao/oracao-para-implorar-gracas/`
+- Maggiorino Vigolungo — `https://www.paoline.org/blessed-and-venerable-pauline-family/venerable-maggiorino-vigolungo/?lang=en`
+- Juan Bonal — `https://www.chcsa.org/Recursos/Descarga/4138/abril-mayo-junio-2024`
+- Aleksander Woźny — `https://www.wkn.com.pl/wp-content/uploads/2020/11/DROGA_Biuletyn-3_2020.pdf#page=24`
+- André Borello — `https://www.paoline.org/bem-aventurados-veneraveis-da-familia-paulina/veneravel-riccardo-andrea-m-borello/?lang=pt-pt`
+- Cardeal Van Thuận — `https://www.cardinalvanthuan.va/en/`
+- Dom Hélder Câmara — `https://www.arquidioceseolindarecife.org/saiba-como-colaborar-para-a-causa-de-beatificacao-e-canonizacao-de-dom-helder/`
+- Padre Reus — `https://padrereus.org.br/wp-content/uploads/2025/09/boletim-07-dez-2012.pdf#page=4`
+- Dom José Antônio do Couto — `https://diocesedetaubate.org.br/dom-jose-antonio-do-coutoviveu-o-evangelho-e-anunciou-cristo/`
+- Eugène Prévost — `https://oblatesbethanie.org/en/prayer-for-the-beatification-of-father-eugene-prevost/`
+- Teresa Neumann — `https://bistum-regensburg.de/fileadmin/Dateien/pdf/Seligsprechung_03_ThereseNeumann.pdf#page=2`
+- Madre Cecília — `https://fcmaria.org.br/canonizacao-da-fundadora-madre-cecilia/`
 
----
+**Nota editorial:** quando o texto exibido no aplicativo é um modelo original do NOVENÁRIO, o link externo é referência para a oração institucional própria; não se afirma que o texto offline seja uma transcrição ou tradução oficial.
 
-## Beato João Maria Boccardo
 
-Senhor Jesus, que vos inclinastes sobre os doentes e os pequenos, nós vos agradecemos por João Maria Boccardo. Como pároco, ele se dedicou à pregação, à catequese e ao cuidado dos idosos e enfermos, fundando as Pobres Filhas de São Caetano para dar continuidade a essa obra. Seu lema de querer o que vós quereis ensina-nos a unir confiança e ação. Dai aos sacerdotes um coração de pai, aos religiosos disponibilidade para servir e aos jovens uma formação cristã sólida. Por sua intercessão, fazei-nos colocar o Reino de Deus acima de nossos interesses. Amém.
+# Adendo v17 - Bloco 04 (outubro a dezembro de 2027)
 
-Fonte biográfica consultada: [Dicastério para as Causas dos Santos](https://www.causesanti.va/it/santi-e-beati/giovanni-maria-boccardo.html).
+Este adendo prevalece sobre qualquer anotação anterior para as pessoas abaixo. Os textos exibidos no aplicativo que não são transcrições de uma fonte institucional estão identificados como modelos originais para leitura offline.
 
----
+## Oração padrão aplicada
+
+A fórmula padrão fornecida pelo responsável do NOVENÁRIO foi aplicada a cinco pessoas sem oração própria institucional confirmada nas fontes consultadas:
+
+- Venerável Servo de Deus Francisco Barrecheguren Montagut.
+- Venerável Servo de Deus Pio XII.
+- Serva de Deus Faustina Zavagli (Irmã Teresa de Jesus Crucificado).
+- Venerável Serva de Deus Giustina Schiapparoli.
+- Venerável Serva de Deus Maria Margherita Diomira do Verbo Encarnado (Maria Allegri).
+
+## Orações próprias ou referências institucionais preservadas
+
+- Anselmo de Santo André Corsini: a postulação disponibiliza orações próprias em polonês; o texto português offline é original, não tradução oficial.
+- São Carlo Acutis: oração de intercessão com Imprimatur da Arquidiocese de Milão.
+- Beata Alexandrina Maria da Costa: Santuário de Alexandrina de Balasar.
+- São Geraldo Majella: subsídio oracional redentorista.
+- Beato Jerzy Popiełuszko: postulação oficial.
+- Beato Manuel Lozano Garrido: oração de intercessão com aprovação eclesiástica do Bispo de Jaén.
+- Santa Isabel da Trindade: texto litúrgico próprio carmelita.
+- Beata Clélia Merloni: Apóstolas do Sagrado Coração de Jesus.
+- Venerável Padre Pelágio Sauter: oração própria pela beatificação, divulgada pela fonte redentorista/Vatican News.
+- Beato Tiago Alberione: Família Paulina.
+- Beata Maria Rosa de Jesus: formulário litúrgico próprio da Arquidiocese de Bologna.
+- Beato Anton Durcovici: oração da causa com aprovação eclesiástica.
+- Santa Maria Maravilhas de Jesus: orações e textos litúrgicos do mosteiro/casa da causa.
+- Venerável Padre Rodolfo Komorek: oração de glorificação com aprovação eclesiástica da Diocese de São José dos Campos.
+- Venerável Madre Bernarda Heimgartner: novena da Congregação das Irmãs da Santa Cruz; o documento antigo ainda usa o título Serva de Deus, mas o título atual é Venerável desde 1994.
+- Serva de Deus Catherine de Hueck Doherty: oração de intercessão da Madonna House, com Imprimatur.
+- Beato Clemente Marchisio: oração das Filhas de São José de Rivalba.
+- Venerável Madre Elísea Oliver Molina: tríduo e novena das Irmãs Carmelitas.
+- Venerável Padre Libério Rodrigues Moreira: oração da causa para pedir a beatificação.
+- Santo Antônio de Sant'Anna Galvão: oração do Santuário Frei Galvão.
+- Beata Sára Salkaházi: referência litúrgica e oração própria da causa.
+- Beato João Maria Boccardo: oração de intercessão do Dicastério para as Causas dos Santos.
+
+## Beatas sem texto próprio institucional localizado
+
+- Beata Maria Luísa Merkert: mantida oração-modelo original, identificada como não oficial; a página oficial consultada é biográfica/litúrgica, sem texto próprio de oração.
+- Beata Margarida de Saboia: mantida oração-modelo original, identificada como não oficial; não foi localizado texto institucional próprio nas fontes consultadas.
+
+## Correções de calendário e status
+
+- Pelágio Sauter: Servo de Deus -> Venerável.
+- Padre Libério Rodrigues Moreira: data de falecimento corrigida para 21 de dezembro de 1980.
+- Maria Margherita Diomira: substituída a oração-modelo anterior pela fórmula padrão, pois não foi confirmada oração própria institucional.
